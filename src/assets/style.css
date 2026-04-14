@@ -1,0 +1,293 @@
+/* Global App Layout */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-layout {
+  display: flex;
+  flex: 1;
+  gap: 20px;
+  padding: 20px;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #1f2937, #2563eb);
+  color: white;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.navbar .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.navbar .brand .logo {
+  font-size: 22px;
+}
+
+.navbar .meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+.date-button {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.date-button:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.date-popover {
+  position: absolute;
+  right: 24px;
+  top: 72px;
+  background: white;
+  color: #111827;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+  padding: 18px;
+  width: 280px;
+  z-index: 20;
+}
+
+.date-popover label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.date-popover input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 12px;
+}
+
+.selected-date {
+  margin: 0;
+  font-size: 13px;
+  color: #475569;
+}
+
+.sidebar {
+  width: 220px;
+  background: #111827;
+  color: white;
+  padding: 24px;
+  border-radius: 18px;
+  height: fit-content;
+  min-height: calc(100vh - 112px);
+  position: sticky;
+  top: 20px;
+}
+
+.sidebar .sidebar-title {
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar a {
+  color: #d1d5db;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 12px;
+  transition: background 0.25s;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: rgba(59, 130, 246, 0.2);
+  color: white;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+}
+
+.hero-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-card h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.hero-card p {
+  max-width: 520px;
+  line-height: 1.7;
+  margin: 12px 0 0;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #475569;
+  font-weight: 600;
+}
+
+.panel-heading {
+  margin-bottom: 18px;
+}
+
+.panel-heading h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.panel-heading p {
+  margin: 8px 0 0;
+  color: #475569;
+}
+
+.user-gateway .user-buttons,
+.user-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.user-gateway .user-panel {
+  margin-top: 22px;
+}
+
+.quick-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+}
+
+.btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 18px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.btn.active {
+  background: #1e40af;
+}
+
+.saved-note {
+  margin-top: 14px;
+  color: #0f172a;
+  background: #eef2ff;
+  border: 1px solid #bfdbfe;
+  padding: 14px 16px;
+  border-radius: 14px;
+}
+
+.user-gateway {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.user-selection-card {
+  padding: 20px;
+}
+
+.user-panel .card {
+  background: #f8fafc;
+  padding: 18px;
+}
+
+.user-panel h3 {
+  margin-top: 0;
+}
+
+.admin-actions,
+.user-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.footer {
+  padding: 18px 24px;
+  text-align: center;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+  .app-layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    min-height: auto;
+    position: relative;
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-card,
+  .quick-form {
+    flex-direction: column;
+  }
+}
